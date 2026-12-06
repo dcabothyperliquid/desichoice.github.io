@@ -1,5 +1,5 @@
 {
- "time": "2026-12-06T03:36:40Z",
+ "time": "2026-12-06T10:25:21Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
@@ -7,14 +7,14 @@
   {
    "url": "https://www.amazon.in/deals",
    "http": 200,
-   "html_len": 533199,
+   "html_len": 551950,
    "cards": 30,
    "marks": []
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 517444,
+   "html_len": 553861,
    "cards": 30,
    "marks": []
   },
