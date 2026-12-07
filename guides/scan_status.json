@@ -1,20 +1,20 @@
 {
- "time": "2026-12-07T03:53:01Z",
+ "time": "2026-12-07T11:35:42Z",
  "mode": "auto",
  "captcha_streak": 0,
- "pages_loaded": 3,
+ "pages_loaded": 5,
  "pages": [
   {
    "url": "https://www.amazon.in/deals",
    "http": 200,
-   "html_len": 568063,
+   "html_len": 552001,
    "cards": 30,
    "marks": []
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 522228,
+   "html_len": 571776,
    "cards": 30,
    "marks": []
   },
@@ -27,8 +27,26 @@
   {
    "url": "deals-api:all",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:grocery",
@@ -171,8 +189,14 @@
   {
    "url": "deals-api:home_kitchen",
    "page": 3,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_kitchen",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:pets",
@@ -218,30 +242,6 @@
   },
   {
    "url": "deals-api:home_improvement",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_improvement",
-   "page": 3,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
    "page": 2,
    "http": 200,
    "products": 30
