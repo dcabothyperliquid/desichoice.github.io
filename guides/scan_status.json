@@ -1,5 +1,5 @@
 {
- "time": "2026-12-09T05:56:40Z",
+ "time": "2026-12-09T06:42:37Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
@@ -7,14 +7,14 @@
   {
    "url": "https://www.amazon.in/deals",
    "http": 200,
-   "html_len": 546295,
+   "html_len": 549440,
    "cards": 30,
    "marks": []
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 567225,
+   "html_len": 531759,
    "cards": 30,
    "marks": []
   },
@@ -39,80 +39,140 @@
   {
    "url": "deals-api:all",
    "page": 3,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:grocery",
    "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:health",
-   "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:health",
+   "url": "deals-api:grocery",
    "page": 1,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:health",
-   "page": 2,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:beauty",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:beauty",
-   "page": 1,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:baby",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:baby",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:baby",
+   "url": "deals-api:grocery",
    "page": 2,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:baby",
+   "url": "deals-api:grocery",
    "page": 3,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:baby",
+   "url": "deals-api:grocery",
    "page": 4,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 4,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:beauty",
+   "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:beauty",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:beauty",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:beauty",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:beauty",
+   "page": 4,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:baby",
+   "page": 0,
+   "http": 503,
+   "products": 0
+  },
+  {
+   "url": "deals-api:home_kitchen",
+   "page": 0,
    "http": 200,
    "products": 30
   },
   {
    "url": "deals-api:home_kitchen",
-   "page": 0,
-   "http": 503,
-   "products": 0
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_kitchen",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_kitchen",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_kitchen",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:pets",
@@ -165,86 +225,26 @@
   {
    "url": "deals-api:home_improvement",
    "page": 3,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:clothing",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 3,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:shoes",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:shoes",
-   "page": 1,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:jewellery",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:jewellery",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:jewellery",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:jewellery",
-   "page": 3,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:jewellery",
+   "url": "deals-api:home_improvement",
    "page": 4,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:clothing",
    "page": 0,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
   },
   {
-   "url": "deals-api:toys",
-   "page": 0,
-   "http": 503,
-   "products": 0
+   "url": "deals-api:clothing",
+   "page": 1,
+   "http": 200,
+   "products": 30
   }
  ]
 }
