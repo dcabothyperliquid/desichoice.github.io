@@ -1,20 +1,23 @@
 {
- "time": "2026-12-11T11:52:55Z",
+ "time": "2026-12-12T04:14:32Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
  "pages": [
   {
    "url": "https://www.amazon.in/deals",
-   "http": 200,
-   "html_len": 567110,
-   "cards": 30,
-   "marks": []
+   "http": 503,
+   "html_len": 1283,
+   "cards": 0,
+   "marks": [
+    "To discuss automated access",
+    "api-services-support@amazon.com"
+   ]
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 491110,
+   "html_len": 472089,
    "cards": 30,
    "marks": []
   },
