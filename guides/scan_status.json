@@ -1,23 +1,20 @@
 {
- "time": "2026-12-14T09:08:21Z",
+ "time": "2026-12-14T09:35:51Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
  "pages": [
   {
    "url": "https://www.amazon.in/deals",
-   "http": 503,
-   "html_len": 1283,
-   "cards": 0,
-   "marks": [
-    "To discuss automated access",
-    "api-services-support@amazon.com"
-   ]
+   "http": 200,
+   "html_len": 530587,
+   "cards": 30,
+   "marks": []
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 503838,
+   "html_len": 474746,
    "cards": 30,
    "marks": []
   },
@@ -42,8 +39,14 @@
   {
    "url": "deals-api:all",
    "page": 3,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:grocery",
@@ -54,12 +57,36 @@
   {
    "url": "deals-api:grocery",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:health",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:health",
+   "page": 1,
    "http": 503,
    "products": 0
   },
@@ -96,12 +123,6 @@
   {
    "url": "deals-api:baby",
    "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:baby",
-   "page": 1,
    "http": 503,
    "products": 0
   },
@@ -150,104 +171,80 @@
   {
    "url": "deals-api:pets",
    "page": 2,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:home_improvement",
-   "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:home_improvement",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_improvement",
-   "page": 2,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 1,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:shoes",
-   "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:shoes",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:shoes",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:shoes",
+   "url": "deals-api:pets",
    "page": 3,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:shoes",
+   "url": "deals-api:pets",
    "page": 4,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:jewellery",
-   "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:electronics",
+   "url": "deals-api:home_improvement",
    "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:home_improvement",
    "page": 1,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:home_improvement",
    "page": 2,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
   },
   {
-   "url": "deals-api:toys",
+   "url": "deals-api:home_improvement",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_improvement",
+   "page": 4,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
    "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:toys",
+   "url": "deals-api:clothing",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 4,
+   "http": 200,
+   "products": 30
   }
  ]
 }
