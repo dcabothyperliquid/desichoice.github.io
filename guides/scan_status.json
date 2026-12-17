@@ -1,20 +1,23 @@
 {
- "time": "2026-12-17T17:14:49Z",
+ "time": "2026-12-17T21:15:07Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
  "pages": [
   {
    "url": "https://www.amazon.in/deals",
-   "http": 200,
-   "html_len": 506128,
-   "cards": 30,
-   "marks": []
+   "http": 503,
+   "html_len": 1283,
+   "cards": 0,
+   "marks": [
+    "To discuss automated access",
+    "api-services-support@amazon.com"
+   ]
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 495681,
+   "html_len": 525886,
    "cards": 30,
    "marks": []
   },
@@ -27,6 +30,12 @@
   {
    "url": "deals-api:grocery",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 1,
    "http": 503,
    "products": 0
   },
@@ -45,42 +54,42 @@
   {
    "url": "deals-api:baby",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:baby",
+   "page": 1,
    "http": 503,
    "products": 0
   },
   {
    "url": "deals-api:home_kitchen",
    "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_kitchen",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_kitchen",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_kitchen",
-   "page": 3,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_kitchen",
-   "page": 4,
    "http": 503,
    "products": 0
   },
   {
    "url": "deals-api:pets",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:pets",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:pets",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:pets",
+   "page": 3,
    "http": 503,
    "products": 0
   },
@@ -111,8 +120,8 @@
   {
    "url": "deals-api:home_improvement",
    "page": 4,
-   "http": 200,
-   "products": 30
+   "http": 503,
+   "products": 0
   },
   {
    "url": "deals-api:clothing",
@@ -123,26 +132,8 @@
   {
    "url": "deals-api:clothing",
    "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 3,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:clothing",
-   "page": 4,
-   "http": 200,
-   "products": 30
+   "http": 503,
+   "products": 0
   },
   {
    "url": "deals-api:shoes",
@@ -153,68 +144,44 @@
   {
    "url": "deals-api:jewellery",
    "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:electronics",
-   "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:jewellery",
    "page": 1,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:jewellery",
    "page": 2,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:jewellery",
    "page": 3,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:electronics",
+   "url": "deals-api:jewellery",
    "page": 4,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:electronics",
+   "page": 0,
    "http": 503,
    "products": 0
   },
   {
    "url": "deals-api:toys",
    "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:toys",
-   "page": 1,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:toys",
-   "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:toys",
-   "page": 3,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:toys",
-   "page": 4,
-   "http": 200,
-   "products": 30
+   "http": 503,
+   "products": 0
   },
   {
    "url": "deals-api:sports",
@@ -237,16 +204,34 @@
   {
    "url": "deals-api:car_bike",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:car_bike",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:car_bike",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:car_bike",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "https://www-amazon-in.translate.goog/s?k=kitchen+tools&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
    "http": 200,
-   "html_len": 7880,
-   "has_results": false,
+   "html_len": 1774333,
+   "has_results": true,
    "marks": [],
-   "cards": 0
+   "cards": 48
   }
  ]
 }
