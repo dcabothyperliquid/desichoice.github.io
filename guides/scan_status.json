@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T23:24:55Z",
+ "time": "2026-12-19T23:58:19Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
@@ -7,14 +7,14 @@
   {
    "url": "https://www.amazon.in/deals",
    "http": 200,
-   "html_len": 493365,
+   "html_len": 529870,
    "cards": 30,
    "marks": []
   },
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 503620,
+   "html_len": 512434,
    "cards": 30,
    "marks": []
   },
@@ -159,8 +159,14 @@
   {
    "url": "deals-api:baby",
    "page": 3,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:baby",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:home_kitchen",
@@ -237,12 +243,6 @@
   {
    "url": "deals-api:home_improvement",
    "page": 2,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:home_improvement",
-   "page": 3,
    "http": 200,
    "products": 30
   }
