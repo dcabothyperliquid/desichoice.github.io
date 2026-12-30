@@ -1,5 +1,5 @@
 {
- "time": "2026-12-30T03:05:10Z",
+ "time": "2026-12-30T09:21:25Z",
  "mode": "auto",
  "captcha_streak": 0,
  "pages_loaded": 3,
@@ -17,19 +17,61 @@
   {
    "url": "https://www.amazon.in/gp/goldbox",
    "http": 200,
-   "html_len": 515537,
+   "html_len": 501159,
    "cards": 30,
    "marks": []
   },
   {
    "url": "deals-api:all",
    "page": 0,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:all",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:grocery",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:grocery",
+   "page": 3,
    "http": 503,
    "products": 0
   },
@@ -48,12 +90,6 @@
   {
    "url": "deals-api:baby",
    "page": 0,
-   "http": 200,
-   "products": 30
-  },
-  {
-   "url": "deals-api:baby",
-   "page": 1,
    "http": 503,
    "products": 0
   },
@@ -72,6 +108,30 @@
   {
    "url": "deals-api:home_improvement",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_improvement",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_improvement",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_improvement",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:home_improvement",
+   "page": 4,
    "http": 503,
    "products": 0
   },
@@ -84,58 +144,110 @@
   {
    "url": "deals-api:clothing",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:clothing",
+   "page": 4,
+   "http": 200,
+   "products": 30
   },
   {
    "url": "deals-api:shoes",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:shoes",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:shoes",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:shoes",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:shoes",
+   "page": 4,
    "http": 503,
    "products": 0
   },
   {
    "url": "deals-api:jewellery",
    "page": 0,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:jewellery",
+   "page": 1,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:jewellery",
+   "page": 2,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:jewellery",
+   "page": 3,
+   "http": 200,
+   "products": 30
+  },
+  {
+   "url": "deals-api:jewellery",
+   "page": 4,
    "http": 503,
    "products": 0
   },
   {
    "url": "deals-api:electronics",
    "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:toys",
-   "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:sports",
-   "page": 0,
-   "http": 503,
-   "products": 0
-  },
-  {
-   "url": "deals-api:car_bike",
-   "page": 0,
    "http": 200,
    "products": 30
   },
   {
-   "url": "deals-api:car_bike",
+   "url": "deals-api:electronics",
    "page": 1,
-   "http": 503,
-   "products": 0
+   "http": 200,
+   "products": 30
   },
   {
-   "url": "https://www-amazon-in.translate.goog/s?k=kitchen+tools&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en",
+   "url": "deals-api:electronics",
+   "page": 2,
    "http": 200,
-   "html_len": 1841971,
-   "has_results": true,
-   "marks": [],
-   "cards": 48
+   "products": 30
+  },
+  {
+   "url": "deals-api:electronics",
+   "page": 3,
+   "http": 503,
+   "products": 0
   }
  ]
 }
